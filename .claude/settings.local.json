@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(for f:*)",
+      "Bash(do)",
+      "Bash(sed -i 's|<footer>\\\\n\\\\s*<p>.*</p>\\\\n\\\\s*</footer>||g' \"$f\")",
+      "Read(//c/xampp/htdocs/synergy-scape/**)",
+      "Bash(done)",
+      "Bash(python3:*)",
+      "Bash(node:*)"
+    ]
+  }
+}
